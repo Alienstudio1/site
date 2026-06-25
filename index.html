@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alien Studio - Estudio creativo especializado en Branding, Diseño Gráfico, Publicidad e Impresión y Desarrollo Web. Ideas de otro planeta para marcas que quieren destacar.">
+    <meta name="keywords" content="alien studio, branding, diseño grafico, diseño web, desarrollo web, publicidad, impresion, identidad corporativa, cali, colombia">
+    <meta name="author" content="Alien Studio">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Alien Studio | Ideas de Otro Planeta">
+    <meta property="og:description" content="Diseñamos identidades visuales y ecosistemas digitales con creatividad disruptiva. No seguimos tendencias. Las abducimos.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.alienstudio.co">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:locale" content="es_CO">
+
+    <title>Alien Studio | Ideas de Otro Planeta</title>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeAgency",
+      "name": "Alien Studio",
+      "url": "https://www.alienstudio.co",
+      "email": "alienstudiocali@gmail.com",
+      "telephone": "+573189966311",
+      "description": "Estudio creativo especializado en Branding, Diseño Gráfico, Publicidad e Impresión y Desarrollo Web.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cali",
+        "addressCountry": "CO"
+      },
+      "sameAs": [
+        "https://www.instagram.com/alienstudio.co",
+        "https://www.behance.net/alienstudio",
+        "https://www.linkedin.com/company/alienstudio"
+      ]
+    }
+    </script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#inicio" class="logo-container" aria-label="Alien Studio - Ir al inicio">
+                <img src="assets/images/logo.svg" alt="Alien Studio Logo" class="logo-img">
+            </a>
+
+            <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+
+            <nav id="primary-navigation" class="nav-menu" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">INICIO</a></li>
+                    <li><a href="#servicios" class="nav-link">SERVICIOS</a></li>
+                    <li><a href="#portafolio" class="nav-link">PORTAFOLIO</a></li>
+                    <li><a href="#nosotros" class="nav-link">NOSOTROS</a></li>
+                    <li><a href="#contacto" class="nav-link">CONTACTO</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta-wrapper">
+                <a href="https://wa.me/573189966311?text=Hola%20Alien%20Studio%2C%20quiero%20hablar%20sobre%20mi%20proyecto"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary btn-talk"
+                   aria-label="Contactar por WhatsApp">
+                    HABLEMOS
+                    <i class="fab fa-whatsapp btn-wa-icon" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ═══════════════════════════════════════
+             HERO SECTION
+             El SVG cubre todo el fondo.
+             El texto flota encima a la izquierda.
+        ════════════════════════════════════════ -->
+        <section id="inicio" class="hero-section">
+
+            <!-- SVG de fondo: ocupa todo el área del hero -->
+            <div class="hero-bg" aria-hidden="true">
+                <img
+                    src="assets/images/fondo_hero.svg"
+                    alt=""
+                    class="hero-bg-img"
+                    role="presentation">
+            </div>
+
+            <!-- Overlay oscuro izquierdo para que el texto sea legible -->
+            <div class="hero-overlay" aria-hidden="true"></div>
+
+            <!-- Contenido centrado verticalmente sobre el fondo -->
+            <div class="hero-container">
+                <div class="hero-content">
+
+                    <h1 class="hero-title">
+                        <span class="hero-title-line1">IDEAS DE</span>
+                        <span class="hero-title-line2">OTRO PLANETA.</span>
+                    </h1>
+
+                    <p class="hero-tagline">
+                        Diseñamos experiencias que <span class="highlight-text">impulsan tu marca.</span>
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#servicios" class="btn btn-primary btn-hero-cta" aria-label="Ver nuestros servicios">
+                            CONOCE NUESTROS SERVICIOS
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="servicios" class="services-section fade-in-element">
+            <div class="section-container">
+                <h2 class="section-title">LO QUE HACEMOS</h2>
+                <p class="section-subtitle">Soluciones creativas que transforman marcas ordinarias en experiencias extraordinarias.</p>
+
+                <!-- BRANDING -->
+                <div class="service-category">
+                    <div class="service-category-header">
+                        <div class="service-category-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="service-category-title">BRANDING</h3>
+                            <p class="service-category-desc">Inmunidad frente a la competencia. Una marca con identidad sólida genera confianza instantánea desde el primer segundo.</p>
+                        </div>
+                    </div>
+                    <div class="service-cards-grid">
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+                            </div>
+                            <h4>Diseño de Logotipo</h4>
+                            <p>Identificadores visuales únicos, memorables y escalables bajo conceptos geométricos estrictos.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+                            </div>
+                            <h4>Manual de Marca</h4>
+                            <p>La biblia de tu identidad. Reglas de uso, tipografías, cromatismo y restricciones para consistencia global.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                            </div>
+                            <h4>Identidad Corporativa</h4>
+                            <p>El ADN de tu empresa aplicado a todos los puntos de contacto clave con tu audiencia.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                            </div>
+                            <h4>Papelería Corporativa</h4>
+                            <p>Tarjetas, hojas membretadas, carpetas y formatos digitales con acabados premium.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DISEÑO GRÁFICO -->
+                <div class="service-category">
+                    <div class="service-category-header">
+                        <div class="service-category-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="service-category-title">DISEÑO GRÁFICO</h3>
+                            <p class="service-category-desc">Claridad comercial. Traducimos la complejidad operativa de tu empresa en piezas visuales atractivas y altamente vendedoras.</p>
+                        </div>
+                    </div>
+                    <div class="service-cards-grid">
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+                            </div>
+                            <h4>Diseño Editorial</h4>
+                            <p>Brochures, catálogos comerciales y perfiles de empresa que los clientes desean conservar.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                            </div>
+                            <h4>Brochures & Catálogos</h4>
+                            <p>Materiales impresos y digitales de alto impacto visual que comunican tu propuesta de valor.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+                            </div>
+                            <h4>Material Publicitario</h4>
+                            <p>Piezas digitales y formatos dinámicos optimizados para entornos de alta competencia visual.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                            </div>
+                            <h4>Redes Sociales</h4>
+                            <p>Contenido visual estratégico para capturar la atención y generar comunidad en plataformas digitales.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PUBLICIDAD E IMPRESIÓN -->
+                <div class="service-category">
+                    <div class="service-category-header">
+                        <div class="service-category-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="service-category-title">PUBLICIDAD E IMPRESIÓN</h3>
+                            <p class="service-category-desc">Dominamos el espacio físico. Vinilos, estructuras portátiles, señalética y displays que consolidan tu presencia de marca en el mundo real.</p>
+                        </div>
+                    </div>
+                    <div class="service-cards-grid service-cards-grid--wide">
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg>
+                            </div>
+                            <h4>Gran Formato</h4>
+                            <p>Vinilos adhesivos y decorativos para transformar espacios arquitectónicos y locales comerciales.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                            </div>
+                            <h4>Roll Ups & Pendones</h4>
+                            <p>Estructuras portátiles y backings institucionales con acabados y sistemas de ensamble premium.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                            </div>
+                            <h4>Señalética & Avisos</h4>
+                            <p>Sistemas de señalética industrial y corporativa con avisos volumétricos de alto impacto.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+                            </div>
+                            <h4>Displays & Móviles</h4>
+                            <p>Elementos dinámicos de exhibición diseñados para captar la mirada desde cualquier ángulo.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <h4>Backings Corporativos</h4>
+                            <p>Fondos institucionales de gran formato para eventos, ruedas de prensa y activaciones de marca.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <h4>Avisos de Fachada</h4>
+                            <p>Identificación exterior de locales y empresas con iluminación y materiales duraderos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DESARROLLO WEB -->
+                <div class="service-category">
+                    <div class="service-category-header">
+                        <div class="service-category-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="service-category-title">DESARROLLO WEB</h3>
+                            <p class="service-category-desc">Tu sitio web se convierte en tu mejor ejecutivo de ventas: trabaja las 24 horas del día, los 7 días de la semana, sin descanso.</p>
+                        </div>
+                    </div>
+                    <div class="service-cards-grid">
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>
+                            </div>
+                            <h4>Landing Pages</h4>
+                            <p>Páginas de destino de alta conversión: transformamos clics en prospectos calificados.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                            </div>
+                            <h4>Sitios Corporativos</h4>
+                            <p>Arquitectura digital robusta para empresas que buscan centralizar su información con autoridad.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+                            </div>
+                            <h4>Tiendas Online</h4>
+                            <p>Plataformas de venta automatizadas con pasarelas de pago integradas y flujos impecables.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                            </div>
+                            <h4>UX / UI</h4>
+                            <p>Diseño centrado en el usuario para interfaces intuitivas que eliminan la fricción en el proceso de compra.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO SECTION -->
+        <section id="portafolio" class="portfolio-section fade-in-element">
+            <div class="section-container">
+                <h2 class="section-title">NUESTRO TRABAJO</h2>
+                <p class="section-subtitle">Proyectos que hablan por sí solos.</p>
+
+                <div class="portfolio-filters" role="tablist" aria-label="Filtrar portafolio por categoría">
+                    <button class="filter-btn active" data-filter="todos" role="tab" aria-selected="true">TODOS</button>
+                    <button class="filter-btn" data-filter="branding" role="tab" aria-selected="false">BRANDING</button>
+                    <button class="filter-btn" data-filter="diseno-grafico" role="tab" aria-selected="false">DISEÑO GRÁFICO</button>
+                    <button class="filter-btn" data-filter="publicidad" role="tab" aria-selected="false">PUBLICIDAD</button>
+                    <button class="filter-btn" data-filter="desarrollo-web" role="tab" aria-selected="false">DESARROLLO WEB</button>
+                </div>
+
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="diseno-grafico">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/images/project1.webp" alt="Proyecto Natural Good - Diseño Gráfico" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">Diseño Gráfico</span>
+                                <h4 class="portfolio-title">Natural Good</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="desarrollo-web">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/images/project2.webp" alt="Proyecto Web - Desarrollo Web" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">Desarrollo Web</span>
+                                <h4 class="portfolio-title">Web Corporativa</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="publicidad">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/images/project3.webp" alt="Ideas Creativas Resultados Reales - Publicidad" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">Publicidad</span>
+                                <h4 class="portfolio-title">Ideas Creativas</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="desarrollo-web">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/images/project4.webp" alt="Green Solutions - Desarrollo Web" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">Desarrollo Web</span>
+                                <h4 class="portfolio-title">Green Solutions</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="branding">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/images/project5.webp" alt="Alien Studio Branding - Identidad Visual" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">Branding</span>
+                                <h4 class="portfolio-title">Alien Studio Brand</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="view-more-container">
+                    <a href="#" class="view-more-link" aria-label="Ver más proyectos en el portafolio">
+                        VER MÁS PROYECTOS
+                        <svg class="icon-arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42 5.43 5.43H5v2z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOSOTROS SECTION -->
+        <section id="nosotros" class="about-section fade-in-element">
+            <div class="section-container">
+                <h2 class="section-title section-title--light">¿QUIÉNES SOMOS?</h2>
+                <p class="about-intro">
+                    Alien Studio es una marca creativa enfocada en diseño, branding, contenido digital y proyectos visuales inspirados en la imaginación, la exploración y la innovación. Utilizamos la figura del OVNI como símbolo de creatividad disruptiva: ideas que vienen <em>"de otro planeta"</em>.
+                </p>
+
+                <div class="about-pillars">
+                    <div class="about-pillar">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                        </div>
+                        <h3>Propósito</h3>
+                        <p>Transformar ideas ordinarias en experiencias visuales extraordinarias.</p>
+                    </div>
+                    <div class="about-pillar">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                        <h3>Misión</h3>
+                        <p>Crear soluciones gráficas y audiovisuales originales que ayuden a las marcas a destacar.</p>
+                    </div>
+                    <div class="about-pillar">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                        <h3>Visión</h3>
+                        <p>Convertirnos en el estudio creativo reconocido por su estilo innovador, divertido y memorable.</p>
+                    </div>
+                </div>
+
+                <div class="about-values">
+                    <h3 class="values-title">NUESTROS VALORES</h3>
+                    <div class="values-list">
+                        <div class="value-item"><span class="value-dot" aria-hidden="true"></span><span>Creatividad</span></div>
+                        <div class="value-item"><span class="value-dot" aria-hidden="true"></span><span>Innovación</span></div>
+                        <div class="value-item"><span class="value-dot" aria-hidden="true"></span><span>Curiosidad</span></div>
+                        <div class="value-item"><span class="value-dot" aria-hidden="true"></span><span>Originalidad</span></div>
+                        <div class="value-item"><span class="value-dot" aria-hidden="true"></span><span>Profesionalismo</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA / CONTACTO -->
+        <section id="contacto" class="cta-section fade-in-element">
+            <div class="cta-inner-container">
+                <div class="cta-content-left">
+                    <h2 class="cta-title">¿LISTO PARA<br><span class="text-accent-green">ABDUCIR IDEAS?</span></h2>
+                    <p class="cta-subtitle">Cuéntanos tu proyecto y llevemos tu marca a <span class="highlight-green">otra galaxia.</span></p>
+                    <a href="https://wa.me/573189966311?text=Hola%20Alien%20Studio%2C%20quiero%20hablar%20sobre%20mi%20proyecto"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-primary btn-cta-form"
+                       aria-label="Contactar por WhatsApp">
+                        HABLEMOS DE TU PROYECTO
+                        <i class="fab fa-whatsapp btn-wa-icon" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <div class="cta-info-center">
+                    <ul class="contact-info-list">
+                        <li>
+                            <span class="info-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                            <a href="mailto:alienstudiocali@gmail.com">alienstudiocali@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="info-icon"><i class="fas fa-phone-alt" aria-hidden="true"></i></span>
+                            <a href="tel:+573189966311">+57 318 996 6311</a>
+                        </li>
+                        <li>
+                            <span class="info-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></span>
+                            <span>Cali, Colombia</span>
+                        </li>
+                        <li>
+                            <span class="info-icon"><i class="fas fa-globe" aria-hidden="true"></i></span>
+                            <a href="https://www.alienstudio.co" target="_blank" rel="noopener noreferrer">www.alienstudio.co</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="cta-brand-right">
+                    <img src="assets/images/footer-logo-img.svg" alt="Alien Studio" class="footer-logo-img">
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram de Alien Studio" class="social-icon-btn"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Behance de Alien Studio" class="social-icon-btn"><i class="fab fa-behance" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Dribbble de Alien Studio" class="social-icon-btn"><i class="fab fa-dribbble" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="LinkedIn de Alien Studio" class="social-icon-btn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada del proyecto">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar vista ampliada">&times;</button>
+        <img src="" alt="" class="lightbox-img" id="lightbox-img">
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
